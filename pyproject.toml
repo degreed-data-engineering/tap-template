@@ -1,17 +1,19 @@
 [tool.poetry]
-name = "tap-template"
+name = "tap-faethm"
 version = "0.0.1"
-description = "`tap-template` is Singer-compliant template tap built with Singer SDK."
+description = "`tap-faethm` is Singer-compliant tap built with Singer SDK."
 authors = ["Derek Visch <dvisch@autoidm.com>"]
 license = "Apache v2"
 
 [tool.poetry.dependencies]
-python = "<3.11,>=3.6.2"
+python = ">=3.9,<3.11"
 requests = "^2.25.1"
-singer-sdk = "0.3.17"
+singer-sdk = "0.46.0"
+cryptography = ">=41.0.2,<44.0.0"
+setuptools = "^78.1.1"
 
 [tool.poetry.dev-dependencies]
-pytest = "^6.2.5"
+pytest = "^7.2.0"
 tox = "^3.24.4"
 flake8 = "^3.9.2"
 black = "^21.9b0"
@@ -26,7 +28,7 @@ viztracer = "^0.15.4"
 [tool.isort]
 profile = "black"
 multi_line_output = 3 # Vertical Hanging Indent
-src_paths = "tap_template"
+src_paths = "tap_faethm"
 
 [build-system]
 requires = ["poetry-core>=1.0.0"]
@@ -34,4 +36,4 @@ build-backend = "poetry.core.masonry.api"
 
 [tool.poetry.scripts]
 # CLI declaration
-tap-template = 'tap_template.tap:cli'
+tap-faethm = 'tap_faethm.tap:cli'
